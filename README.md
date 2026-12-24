@@ -26,6 +26,12 @@ Limit work to a single batch:
 go run . app.db --pages 50
 ```
 
+Preview without writing:
+
+```sh
+go run . app.db --pages 200 --dry-run
+```
+
 ## Edge cases
 
 - The database must be writable by the current user.
