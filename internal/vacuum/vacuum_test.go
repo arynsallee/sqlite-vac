@@ -29,6 +29,7 @@ func TestParsePageCounts(t *testing.T) {
 	}{
 		{"two counts", "1842\n1531\n", 2, ""},
 		{"blank lines", "\n10\n\n7\n", 2, ""},
+		{"carriage return", "10\r\n7\r\n", 2, ""},
 		{"one count", "10\n", 0, "at least 2"},
 		{"junk", "10\nnot-a-number\n", 0, "unexpected"},
 	}
